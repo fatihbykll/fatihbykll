@@ -4,8 +4,6 @@
 
 # Fatih Bıyıklı
 
-[Canlı demo](https://fatihbykll.github.io/)
-
 **Yazılım mühendisliği öğrencisi · Karadeniz Teknik Üniversitesi · Trabzon**
 
 Web ve mobil uygulamalar geliştiriyorum. Siber güvenlik tarafında CTF yarışmalarına katılıyor, endüstriyel kontrol sistemlerinde ağ trafiğinin olağan davranıştan nasıl saptığını araştırıyorum.
@@ -37,7 +35,7 @@ KTÜ Kriptoloji dersi için hazırladığım web uygulamasında istemci ve sunuc
 - [NetWatch](https://github.com/fatihbykll/netwatch-demo) · Kurgusal sistem olaylarını önceliğe göre filtreleyen çevrimdışı izleme paneli.
 
 - [E-Eczane](https://github.com/fatihbykll/e-eczane-demo) · Django ve SQLite ile oturum bazlı sepet, stok denetimi ve otomatik testler.
-- [Java ile sözlük yapısı](https://github.com/fatihbykll/veriyapilari-java) · Aynı bölmeye düşen anahtarları aynı listede saklayan bir veri yapısı.
+- [Java ile sözlük yapısı](https://github.com/fatihbykll/veriyapilari) · Aynı bölmeye düşen anahtarları aynı listede saklayan bir veri yapısı.
 
 ## Deneyim ve çalışmalar
 
@@ -51,8 +49,6 @@ KTÜ Kriptoloji dersi için hazırladığım web uygulamasında istemci ve sunuc
 
 ## Fatih Bıyıklı · Software engineering student
 
-[Live demo](https://fatihbykll.github.io/en.html)
-
 I study software engineering at Karadeniz Technical University in Trabzon. I build web and mobile applications, participate in CTF competitions and research anomaly detection in industrial networks.
 
 [English portfolio](https://fatihbykll.github.io/en.html) · [LinkedIn](https://www.linkedin.com/in/fatihbykl/)
@@ -63,7 +59,7 @@ I study software engineering at Karadeniz Technical University in Trabzon. I bui
 - [Library reservations](https://github.com/fatihbykll/mobilprogramlama_proje) · A Flutter app for finding desks and tracking borrowed books.
 - [NetWatch](https://github.com/fatihbykll/netwatch-demo) · An offline dashboard with fictional events.
 - [E-Eczane](https://github.com/fatihbykll/e-eczane-demo) · A Django cart with session isolation and stock checks.
-- [Java hash table](https://github.com/fatihbykll/veriyapilari-java) · Collision handling through separate chaining.
+- [Java hash table](https://github.com/fatihbykll/veriyapilari) · Collision handling through separate chaining.
 - [Network security coursework](https://github.com/fatihbykll/kriptoloji) · A local Flask application for studying message flow.
 
 ### Experience
