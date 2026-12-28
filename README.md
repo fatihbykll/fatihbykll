@@ -28,6 +28,8 @@ KTÜ Kriptoloji dersi için hazırladığım web uygulamasında istemci ve sunuc
 
 ### Diğer çalışmalar
 
+- [NetWatch](https://github.com/fatihbykll/netwatch-demo) · Kurgusal sistem olaylarını önceliğe göre filtreleyen çevrimdışı izleme paneli.
+
 - [E-Eczane](https://github.com/fatihbykll/e-eczane-demo) · Django ve SQLite ile oturum bazlı sepet, stok denetimi ve otomatik testler.
 - [Java ile sözlük yapısı](https://github.com/fatihbykll/veriyapilari-java) · Aynı bölmeye düşen anahtarları aynı listede saklayan bir veri yapısı.
 
