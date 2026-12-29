@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200">
+<title>Fatih Bıyıklı · fatihOS</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#061420"/><stop offset="1" stop-color="#103652"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#51cbec" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="960" height="200" rx="18" fill="url(#bg)"/>
+<rect width="960" height="200" rx="18" fill="url(#grid)"/>
+<g font-family="monospace" fill="#56e6ff" font-size="22">
+<text x="44" y="52">fatihOS ~/portfolio</text>
+<text x="42" y="120" fill="#effaff" font-family="Arial,sans-serif" font-size="56" font-weight="700">Fatih Bıyıklı</text>
+<text x="44" y="166" fill="#b6d9ed">.NET · Angular · Flutter · CTF</text>
+</g>
+<g fill="none" stroke="#59dbff" stroke-width="2">
+<path d="M550 103H620L672 51H725M580 161H673L705 129H745M839 78H874L910 42H960M829 139H866L897 170H960" opacity=".55"/>
+<circle cx="550" cy="103" r="5"/><circle cx="580" cy="161" r="5"/>
+<rect x="712" y="37" width="128" height="126" rx="28" fill="#061723"/>
+<path d="M745 76L772 101L745 126M782 126H810" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g></svg>

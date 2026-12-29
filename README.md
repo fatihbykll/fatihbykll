@@ -2,7 +2,7 @@
 
 <a id="tr"></a>
 
-# Fatih Bıyıklı
+[![Fatih Bıyıklı · fatihOS](banner.svg)](https://fatihbykll.github.io/)
 
 **Yazılım mühendisliği öğrencisi · Karadeniz Teknik Üniversitesi · Trabzon**
 
